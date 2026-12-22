@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "loader": "fabric",
+  "minecraftVersion": "1.21.4",
+  "modId": "glaciteprofit",
+  "priceMode": "instant_sell",
+  "bazaarRefreshSeconds": 60,
+  "tracking": {
+    "trackMinedDrops": true,
+    "trackMobDrops": true,
+    "trackAutomatonDrops": true,
+    "trackGlaciteTunnels": true,
+    "trackMineshafts": true,
+    "useSackMessages": true,
+    "useInventoryDelta": true,
+    "showTooltipValues": true,
+    "autoPauseOnLobbyLeave": true,
+    "quickForgePercent": 30,
+    "excludeCorpses": true,
+    "excludePowder": true
+  },
+  "hud": {
+    "showOnHud": true,
+    "compactMode": false,
+    "showCoinsPerHour": true,
+    "showMinedMobSplit": true,
+    "showTimer": true,
+    "showBazaarAge": true,
+    "showTopDrops": true,
+    "maxTopDrops": 5,
+    "xPercent": 3,
+    "yPercent": 6,
+    "scale": 1,
+    "opacity": 84
+  },
+  "keybinds": {
+    "toggleHud": "key.keyboard.h",
+    "saveSession": "key.keyboard.j",
+    "newSession": "key.keyboard.k",
+    "openAnalyzer": "key.keyboard.u"
+  }
+}

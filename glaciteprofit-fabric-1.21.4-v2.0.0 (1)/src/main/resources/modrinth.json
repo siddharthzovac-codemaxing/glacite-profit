@@ -1,0 +1,25 @@
+{
+  "slug": "glacite-profit",
+  "title": "Glacite Profit",
+  "summary": "Read-only Fabric 1.21.4 SkyBlock Glacite Tunnels & Mineshaft profit tracker with live Bazaar pricing, Automaton farming, and 3-pillar Forge analysis.",
+  "project_type": "mod",
+  "loaders": [
+    "fabric"
+  ],
+  "game_versions": [
+    "1.21.4"
+  ],
+  "client_side": "required",
+  "server_side": "unsupported",
+  "categories": [
+    "utility",
+    "economy"
+  ],
+  "license": "MIT",
+  "dependencies": [
+    {
+      "project_id": "P7dR8mSH",
+      "dependency_type": "required"
+    }
+  ]
+}
